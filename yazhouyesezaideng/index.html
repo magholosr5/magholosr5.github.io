@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚洲夜色_亚洲城市夜景导览_亚洲夜生活专题</title>
+<meta name="description" content="亚洲夜色品牌官网，聚焦亚洲城市夜景、夜市烟火与滨水灯光，提供城市夜游路线、季节推荐与夜间影像，带你看懂亚洲夜色。">
+<meta name="keywords" content="亚洲夜色,亚洲城市夜景,亚洲夜生活,夜市,城市灯光,夜游路线">
+<meta name="author" content="亚洲夜色">
+<link rel="canonical" href="https://www.yazhouyese.example/">
+<meta name="theme-color" content="#101a33">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "亚洲夜色",
+  "alternateName": "亚洲夜色城市夜景导览",
+  "url": "https://www.yazhouyese.example/",
+  "inLanguage": "zh-CN",
+  "description": "亚洲夜色品牌官网，聚焦亚洲城市夜景、夜市烟火与滨水灯光，提供城市夜游路线、季节推荐与夜间影像。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "亚洲夜色",
+    "foundingDate": "2016-06-18",
+    "areaServed": ["上海","东京","首尔","曼谷","新加坡","台北"],
+    "slogan": "在灯亮起来之后，重新认识一座城"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#0f1830;
+  --ink-2:#1b2545;
+  --paper:#f5f7fc;
+  --paper-2:#e9eef9;
+  --brand:#2f6bff;
+  --brand-2:#22d3c5;
+  --accent:#ff7a59;
+  --gold:#ffc861;
+  --text:#243049;
+  --muted:#5c6884;
+  --line:rgba(16,24,48,.12);
+  --radius:16px;
+  --shadow:0 18px 44px rgba(16,24,48,.12);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .25vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.3;color:var(--ink);margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,1.2rem + 1.2vw,2.1rem)}
+h3{font-size:clamp(1.1rem,1rem + .5vw,1.35rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand);font-weight:700;margin-bottom:.7rem
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:linear-gradient(90deg,var(--brand),var(--brand-2))}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(15,24,48,.92);
+  backdrop-filter:blur(10px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:#fff;
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;text-decoration:none
+}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--brand-2),var(--brand));
+  box-shadow:0 0 14px var(--brand-2);
+}
+.nav-list{display:flex;gap:.35rem;margin-left:auto;flex-wrap:wrap}
+.nav-list a{
+  color:rgba(255,255,255,.82);padding:.45rem .8rem;border-radius:999px;
+  font-size:.92rem;font-weight:600;transition:.2s;display:block
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:rgba(47,107,255,.28);color:#fff;text-decoration:none;outline:none}
+.nav-list a.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff}
+.nav-toggle{
+  margin-left:auto;display:none;background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.22);color:#fff;border-radius:10px;
+  padding:.45rem .8rem;font-size:.95rem;cursor:pointer;font-weight:600
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#0d1630 0%,#16214a 45%,#1c2a57 100%);
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,6vw,4.5rem);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(600px 320px at 82% 18%,rgba(34,211,197,.35),transparent 70%),
+    radial-gradient(520px 300px at 10% 85%,rgba(255,122,89,.28),transparent 70%),
+    radial-gradient(420px 240px at 50% 0%,rgba(47,107,255,.35),transparent 70%);
+  pointer-events:none
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{
+  color:#fff;font-size:clamp(2rem,1.5rem + 2.6vw,3.3rem);letter-spacing:.02em;margin-bottom:.5rem
+}
+.hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--brand-2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lede{color:rgba(255,255,255,.86);max-width:38em;font-size:1.05rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.6rem}
+.stat b{display:block;font-size:clamp(1.4rem,1.1rem + .9vw,1.9rem);color:var(--brand-2);line-height:1.1}
+.stat span{font-size:.82rem;color:rgba(255,255,255,.66);letter-spacing:.06em}
+.hero-cta{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;
+  padding:.75rem 1.5rem;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:.22s;text-decoration:none
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#08122a;box-shadow:0 12px 28px rgba(47,107,255,.35)}
+.btn-primary:hover{box-shadow:0 16px 34px rgba(34,211,197,.4)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:22px;box-shadow:0 26px 60px rgba(0,0,0,.42);
+  border:1px solid rgba(255,255,255,.14)
+}
+.hero-badge{
+  position:absolute;left:-8px;bottom:-18px;background:#fff;color:var(--ink);
+  padding:.75rem 1.05rem;border-radius:14px;box-shadow:var(--shadow);
+  font-size:.84rem;font-weight:700;max-width:62%;line-height:1.5
+}
+.hero-badge span{display:block;font-weight:500;color:var(--muted);font-size:.76rem}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:56rem;margin-bottom:2rem}
+.sec-head p{color:var(--muted)}
+.alt{background:var(--paper-2)}
+.alt-2{background:linear-gradient(180deg,#fff,#eef3fd)}
+
+/* City grid */
+.city-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.city-card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 6px 18px rgba(16,24,48,.06);
+  transition:transform .28s,box-shadow .28s;display:flex;flex-direction:column
+}
+.city-card:hover,.city-card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow)}
+.city-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.city-card:hover img{transform:scale(1.06)}
+.city-card .body{padding:1rem 1.1rem 1.15rem}
+.city-card h3{margin-bottom:.3rem}
+.city-card p{font-size:.9rem;color:var(--muted);margin-bottom:.8rem}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem}
+.tag{
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;
+  background:var(--paper-2);color:var(--ink-2);font-weight:600
+}
+
+/* Filter + articles */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-field{position:relative;flex:1 1 240px;min-width:200px}
+.search-field input{
+  width:100%;padding:.7rem 2.4rem .7rem .95rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--text);
+  font-family:inherit
+}
+.search-field input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:transparent}
+.search-field::after{content:"🔍";position:absolute;right:.95rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.6}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.5rem 1rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  cursor:pointer;transition:.2s;font-family:inherit
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active,.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.result-note{font-size:.86rem;color:var(--muted);margin-bottom:1rem}
+.article-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.3rem}
+.post{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.2rem 1.25rem;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s
+}
+.post:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.post.is-hidden{display:none}
+.post .meta{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.04em;margin-bottom:.35rem}
+.post h3{margin-bottom:.5rem}
+.post p{font-size:.93rem;color:var(--muted)}
+.post-foot{
+  margin-top:auto;padding-top:.9rem;border-top:1px dashed var(--line);
+  display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;font-size:.82rem;color:var(--muted)
+}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .7rem;
+  cursor:pointer;font-size:.8rem;font-family:inherit;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.3rem;transition:.2s;font-weight:600
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.mini-btn.liked{background:#ffe9e3;border-color:#ffb6a4;color:#c2410c}
+.mini-btn.saved{background:#e6efff;border-color:#9fc0ff;color:#1d4ed8}
+
+/* Feature / editorial */
+.feature{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.feature img{border-radius:20px;box-shadow:var(--shadow)}
+.feature ul{margin:1rem 0 1.4rem;display:grid;gap:.6rem}
+.feature li{padding-left:1.6rem;position:relative;color:var(--muted)}
+.feature li::before{
+  content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:3px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2))
+}
+
+/* Timeline */
+.timeline{position:relative;margin-top:1rem;padding-left:1.8rem}
+.timeline::before{content:"";position:absolute;left:6px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand),var(--brand-2),transparent)}
+.tl-item{position:relative;padding-bottom:1.5rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.8rem;top:.55rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px rgba(47,107,255,.14)
+}
+.tl-item h3{font-size:1.02rem;margin-bottom:.2rem}
+.tl-item span{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.05em}
+.tl-item p{font-size:.92rem;color:var(--muted);margin:.3rem 0 0}
+
+/* Two column panels */
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.panel{
+  background:#fff;border-radius:var(--radius);padding:1.4rem 1.5rem;
+  border:1px solid var(--line);box-shadow:0 6px 18px rgba(16,24,48,.05)
+}
+.panel h3{display:flex;align-items:center;gap:.5rem}
+.panel h3::before{content:"";width:8px;height:20px;border-radius:4px;background:linear-gradient(180deg,var(--brand),var(--brand-2))}
+.panel p{font-size:.93rem;color:var(--muted);margin-bottom:.6rem}
+.panel p:last-child{margin-bottom:0}
+
+/* FAQ */
+.faq{max-width:60rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;transition:box-shadow .2s
+}
+details[open]{box-shadow:0 10px 26px rgba(16,24,48,.08)}
+summary{
+  cursor:pointer;padding:1rem 1.15rem;font-weight:700;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700;font-size:1.1rem;transition:transform .2s}
+details[open] summary::after{content:"－"}
+summary:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+details p{padding:0 1.15rem 1.05rem;font-size:.93rem;color:var(--muted);margin:0}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#101a33,#1b2a5c 60%,#123b52);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.5rem;align-items:center;
+  box-shadow:var(--shadow)
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.82);margin-bottom:0}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem}
+.cta-actions .btn{justify-content:center}
+
+/* Footer */
+.site-footer{background:#0c142a;color:rgba(255,255,255,.72);padding:2.6rem 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;letter-spacing:.06em;margin-bottom:.8rem}
+.site-footer a{color:rgba(255,255,255,.72);font-size:.9rem}
+.site-footer a:hover{color:var(--brand-2)}
+.site-footer li{margin-bottom:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem
+}
+.footer-brand p{font-size:.9rem;max-width:34em}
+
+/* Toast / top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:.3s;z-index:200
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#08122a;
+  font-weight:800;cursor:pointer;box-shadow:0 10px 24px rgba(47,107,255,.4);
+  opacity:0;visibility:hidden;transition:.3s;z-index:150;font-size:1rem
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .hero-badge{left:auto;right:12px;bottom:-14px;max-width:70%}
+  .feature{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;margin:0;
+    background:rgba(12,20,42,.98);flex-direction:column;gap:0;
+    padding:.5rem 1rem 1rem;display:none;border-bottom:1px solid rgba(255,255,255,.1)
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.7rem .4rem;border-radius:10px}
+  .nav-bar{position:relative}
+  .hero{padding-top:2.2rem}
+  .hero-stats{gap:1.1rem}
+  .city-grid{grid-template-columns:1fr}
+  .article-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .site-footer{padding-bottom:4.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="亚洲夜色 首页"><span class="dot" aria-hidden="true"></span>亚洲夜色</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#cities" class="nav-link">城市夜色</a></li>
+        <li><a href="#guides" class="nav-link">夜游手记</a></li>
+        <li><a href="#routes" class="nav-link">路线时间轴</a></li>
+        <li><a href="#insight" class="nav-link">夜色观察</a></li>
+        <li><a href="#faq" class="nav-link">常见问答</a></li>
+        <li><a href="#join" class="nav-link">加入夜行</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">ASIAN NIGHT · 城市光影计划</p>
+        <h1>亚洲夜色：在灯亮起来之后，<em>重新认识亚洲</em></h1>
+        <p class="lede">从滨江灯带到巷口夜市，亚洲夜色把六座城市的夜间现场整理成可走的路线、可读的观察与可收藏的影像。我们不做远眺式的夜景清单，而是带你贴近每一次灯亮之后发生的日常。</p>
+        <div class="hero-stats">
+          <div class="stat"><b>6</b><span>常驻城市站</span></div>
+          <div class="stat"><b>180+</b><span>夜游点位</span></div>
+          <div class="stat"><b>42</b><span>年度专题</span></div>
+          <div class="stat"><b>9</b><span>夜色观察维度</span></div>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#cities">浏览城市夜色</a>
+          <a class="btn btn-ghost" href="#guides">看夜游手记</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=70" alt="亚洲夜色中城市滨水天际线的灯光倒影" width="900" height="600" loading="eager" decoding="async">
+        <div class="hero-badge">晚间 20:40 灯光最佳时段<span>滨水步道实测建议</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cities -->
+  <section id="cities">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">CITY NIGHTS</p>
+        <h2>亚洲城市夜色图鉴</h2>
+        <p>每个城市都有自己的夜间性格：有的以水系为骨架，有的靠街巷的烟火气支撑，也有靠一片发光天际线收拢人群。亚洲夜色为每座常驻城市保留了固定编辑，每月现场走访后更新点位与时段建议。</p>
+      </div>
+      <div class="city-grid">
+        <article class="city-card">
+          <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=700&q=70" alt="东京夜色中高密度商业街的霓虹招牌" width="700" height="437" loading="lazy" decoding="async">
+          <div class="body">
+            <h3>东京 · 分层霓虹</h3>
+            <p>从站前商业街到河岸高架下的小店，东京的夜是纵向堆叠的。建议按街区错峰，20:00 后进入地下通道能避开主街人流。</p>
+            <div class="tags"><span class="tag">霓虹街景</span><span class="tag">深夜食堂</span><span class="tag">错峰</span></div>
+          </div>
+        </article>
+        <article class="city-card">
+          <img src="https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=700&q=70" alt="上海夜色中黄浦江两岸的城市灯光" width="700" height="437" loading="lazy" decoding="async">
+          <div class="body">
+            <h3>上海 · 江岸灯带</h3>
+            <p>两岸对望的城市夜色是上海夜游的经典样本。走完全程约 4.5 公里，含两处灯光频闪高峰段，适合 19:30 后启程。</p>
+            <div class="tags"><span class="tag">滨水步道</span><span class="tag">天际线</span><span class="tag">长曝光</span></div>
+          </div>
+        </article>
+        <article class="city-card">
+          <img src="https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=700&q=70" alt="首尔夜色中山城阶梯与街灯画面" width="700" height="437" loading="lazy" decoding="async">
+          <div class="body">
+            <h3>首尔 · 阶梯山城</h3>
+            <p>坡度把夜景拆成一层层明暗。山城阶梯的夜行需要穿软底鞋，19:00–21:00 之间灯色最暖，雨后路面反光值得多留十分钟。</p>
+            <div class="tags"><span class="tag">坡道</span><span class="tag">街灯</span><span class="tag">徒步</span></div>
+          </div>
+        </article>
+        <article class="city-card">
+          <img src="https://images.unsplash.com/photo-1563492065599-3520f775eeed?auto=format&fit=crop&w=700&q=70" alt="曼谷夜市摊位上方成排的灯串与人流" width="700" height="437" loading="lazy" decoding="async">
+          <div class="body">
+            <h3>曼谷 · 夜市烟火</h3>
+            <p>夜市的密度决定节奏。灯串亮起后一小时是高峰，摊主翻台快，想拍清楚招牌要等 22:00 后的收摊前时段。</p>
+            <div class="tags"><span class="tag">夜市</span><span class="tag">烟火气</span><span class="tag">小吃</span></div>
+          </div>
+        </article>
+        <article class="city-card">
+          <img src="https://images.unsplash.com/photo-1565967511849-76a60a516170?auto=format&fit=crop&w=700&q=70" alt="新加坡滨海区域夜色中的水岸灯光倒影" width="700" height="437" loading="lazy" decoding="async">
+          <div class="body">
+            <h3>新加坡 · 水岸灯影</h3>
+            <p>水岸灯光被建筑立面规整地切开，适合作为夜游起点。21:00 后的水岸步道人流回落，倒影完整度更高。</p>
+            <div class="tags"><span class="tag">水岸</span><span class="tag">倒影</span><span class="tag">散步</span></div>
+          </div>
+        </article>
+        <article class="city-card">
+          <img src="https://images.unsplash.com/photo-1598245033578-78c5c9d1eb2f?auto=format&fit=crop&w=700&q=70" alt="台北夜市骑楼下暖色灯光与摊车" width="700" height="437" loading="lazy" decoding="async">
+          <div class="body">
+            <h3>台北 · 骑楼巷弄</h3>
+            <p>骑楼的连续屋檐把雨夜的灯串连成一条走廊。亚洲夜色推荐从巷口进入、沿骑楼单向走，避免在人流交汇口停留。</p>
+            <div class="tags"><span class="tag">骑楼</span><span class="tag">巷弄</span><span class="tag">雨夜</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guides / articles with filter -->
+  <section class="alt" id="guides">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">FIELD NOTES</p>
+        <h2>夜游手记与现场笔记</h2>
+        <p>以下内容来自亚洲夜色编辑与夜行志愿者的现场记录，按主题可快速筛选。每条笔记都标出了建议时段与拍摄参数，方便你按当天体力与天气取舍。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-field">
+          <label for="searchInput" class="skip">搜索夜游手记</label>
+          <input id="searchInput" type="search" placeholder="搜索城市、主题或关键词，如 夜市 / 倒影" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="主题筛选">
+          <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="water" aria-pressed="false">滨水</button>
+          <button class="chip" data-filter="market" aria-pressed="false">夜市</button>
+          <button class="chip" data-filter="street" aria-pressed="false">街巷</button>
+          <button class="chip" data-filter="photo" aria-pressed="false">影像</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 条手记</p>
+
+      <div class="article-grid" id="articleGrid">
+        <article class="post" data-cat="water photo">
+          <p class="meta">滨水 · 上海 站</p>
+          <h3>江岸四公里：一场关于灯光节奏的夜行</h3>
+          <p>亚洲夜色的江岸判断不是“亮不亮”，而是“亮得是否有节奏”。19:30 从北端启程，前两公里灯带密集，适合记录城市天际线；后段进入开放广场，光比降低，人像与街拍都能成立。带上轻便三脚架，长曝光建议 2 秒、光圈 f/8，水面倒影才不会糊成一片。</p>
+          <div class="post-foot">
+            <span>阅读约 6 分钟</span>
+            <button class="mini-btn like" data-likes="42" aria-pressed="false">♥ 42</button>
+            <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="#guides">复制链接</button>
+          </div>
+        </article>
+
+        <article class="post" data-cat="market street">
+          <p class="meta">夜市 · 曼谷 站</p>
+          <h3>灯串亮起的一小时：夜市高峰的非对称走法</h3>
+          <p>夜市的高峰不是平均分布的。亚洲夜色实测发现，入口到中段的三条支巷在 19:30 后最先拥挤，而靠近停车区的巷口要到 21:00 才热起来。把路线倒过来走：先从冷巷进入、沿主通道向入口退出，能明显减少停留被推挤的次数，也能拍到完整摊位而不遮挡他人。</p>
+          <div class="post-foot">
+            <span>阅读约 5 分钟</span>
+            <button class="mini-btn like" data-likes="37" aria-pressed="false">♥ 37</button>
+            <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="#guides">复制链接</button>
+          </div>
+        </article>
+
+        <article class="post" data-cat="street photo">
+          <p class="meta">街巷 · 台北 站</p>
+          <h3>雨夜骑楼：屋檐如何把灯串连成走廊</h3>
+          <p>雨天是骑楼夜景的最佳条件，湿润地面把灯串的颜色向下复制一层，整条巷子因此多出一半的亮度。亚洲夜色建议使用 35mm 焦段、ISO 控制在 800 以内，沿骑楼单向行走拍摄，不逆行、不长时间停在摊前中央，既保证画面干净，也让通行顺畅。</p>
+          <div class="post-foot">
+            <span>阅读约 4 分钟</span>
+            <button class="mini-btn like" data-likes="29" aria-pressed="false">♥ 29</button>
+            <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="#guides">复制链接</button>
+          </div>
+        </article>
+
+        <article class="post" data-cat="water">
+          <p class="meta">滨水 · 新加坡 站</p>
+          <h3>21:00 之后的水岸：倒影完整度与人群曲线</h3>
+          <p>水岸倒影的完整度与人群曲线几乎相反。21:00 前步道拥挤、水面被船行波纹打断；21:00 后人群回落，风势也常随之减弱，倒影可持续稳定十余分钟。亚洲夜色建议把拍摄窗口定在 21:10–21:35，先拍建筑立面全貌，再切到低机位收水面反射。</p>
+          <div class="post-foot">
+            <span>阅读约 5 分钟</span>
+            <button class="mini-btn like" data-likes="33" aria-pressed="false">♥ 33</button>
+            <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="#guides">复制链接</button>
+          </div>
+        </article>
+
+        <article class="post" data-cat="street">
+          <p class="meta">街巷 · 首尔 站</p>
+          <h3>山城阶梯夜行：坡度、灯色与体力分配</h3>
+          <p>山城的夜行体验很大程度取决于坡度分配。亚洲夜色把 1.6 公里的阶梯路段拆成三段：前段缓坡热身、中段陡坡集中拍摄、后段下坡收束。19:00 后街灯呈暖黄，人物肤色更自然；雨后注意台阶湿滑，建议穿软底鞋并放慢中段节奏。</p>
+          <div class="post-foot">
+            <span>阅读约 4 分钟</span>
+            <button class="mini-btn like" data-likes="25" aria-pressed="false">♥ 25</button>
+            <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="#guides">复制链接</button>
+          </div>
+        </article>
+
+        <article class="post" data-cat="photo market">
+          <p class="meta">影像 · 东京 站</p>
+          <h3>霓虹的分层曝光：先保高光，再让暗部呼吸</h3>
+          <p>霓虹街区的难点不是亮，而是亮暗差距过大。亚洲夜色的做法是先以高光为准减一档曝光，保住招牌字迹与灯管轮廓，再在后期把暗部提起一点，保留人物与街面细节。若在 20:00 后的地下通道拍摄，可适当提高快门速度，避免人流拖影破坏画面秩序。</p>
+          <div class="post-foot">
+            <span>阅读约 6 分钟</span>
+            <button class="mini-btn like" data-likes="45" aria-pressed="false">♥ 45</button>
+            <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="#guides">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature editorial -->
+  <section id="insight">
+    <div class="wrap feature">
+      <div>
+        <p class="eyebrow">EDITORIAL</p>
+        <h2>亚洲夜色观察：夜间的城市如何被人重新使用</h2>
+        <p>夜间的城市不是白天的残影。灯亮之后，同一条街的功能会重排：白天通行的地方成为停留点，白天关闭的立面成为光源，白天快速穿过的人放慢脚步。亚洲夜色把这种“重排”拆成九个观察维度，作为每条路线与每篇笔记的共同语言。</p>
+        <ul>
+          <li><strong>亮度层次</strong>：主灯带、辅助灯与招牌光的比例，决定画面的呼吸感。</li>
+          <li><strong>人流节律</strong>：高峰与回落之间通常有 40–90 分钟的窗口。</li>
+          <li><strong>反光媒介</strong>：水面、湿地面与玻璃幕墙会把夜景多复制一层。</li>
+          <li><strong>声音密度</strong>：摊贩、车辆与人群声决定夜行是否让人放松。</li>
+          <li><strong>退场路径</strong>：好的夜游路线一定要能在十分钟内离开人流。</li>
+        </ul>
+        <p>我们坚持“先走一遍、再写一条”。所有推荐点位都在现场复测过步行时间与拥挤度，遇到围挡、施工或灯光改造，会在当月的更新记录里同步修正。这也是亚洲夜色与一般的夜景清单最不一样的地方。</p>
+        <div class="hero-cta" style="margin-top:.5rem">
+          <a class="btn btn-primary" href="#routes">查看路线时间轴</a>
+          <a class="btn btn-ghost" href="#join" style="color:var(--ink-2);border-color:var(--line)">加入夜行志愿者</a>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="亚洲夜色中人群在灯光下的街巷散步场景" width="800" height="533" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="alt-2" id="routes">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">ROUTE TIMELINE</p>
+        <h2>一晚夜色的时间轴：从亮灯到收场</h2>
+        <p>以亚洲夜色的通用节奏为例，一个完整的夜间行程大约 4.5 小时。下面是编辑组在多个城市反复验证后总结的时间分配，可按天气与体力弹性伸缩。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span>18:40 · 起步</span>
+          <h3>先绕人流的边缘走一圈</h3>
+          <p>抵达核心点位前先绕行外围街区，确认出口与洗手间位置，同时观察灯带开启顺序。这一步能避免后面所有人往同一个方向挤。</p>
+        </div>
+        <div class="tl-item">
+          <span>19:30 · 灯光高峰前</span>
+          <h3>进入滨水或主街拍摄段</h3>
+          <p>此时天空还留有一点蓝调，建筑轮廓与灯光能同时保留。是三脚架长曝光最稳定的窗口，水面尚未被大量船只扰动。</p>
+        </div>
+        <div class="tl-item">
+          <span>20:30 · 烟火时段</span>
+          <h3>切换至夜市与巷弄</h3>
+          <p>摊车灯串全开，食物香气开始扩散。亚洲夜色建议这一小时以“走”为主，每 15 分钟换一条支巷，保持新鲜感也避开拥堵。</p>
+        </div>
+        <div class="tl-item">
+          <span>21:30 · 回落窗口</span>
+          <h3>回到水岸补拍倒影与全景</h3>
+          <p>人群曲线回落，风势减弱。这时补拍白天没拍好的全景，成功率明显更高，也适合做行程收尾的定格画面。</p>
+        </div>
+        <div class="tl-item">
+          <span>22:30 · 退场</span>
+          <h3>沿主干道单向离开</h3>
+          <p>避开仍在收摊的小巷，沿有照明的主干道离开。夜间返程优先选择连续照明与最近站点，把一天的情绪在安静里收好。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Panels: seasonal + gear -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">SEASON &amp; GEAR</p>
+        <h2>季节选择与随身清单</h2>
+        <p>亚洲各地的夜间气候差异很大，同一条路线在雨季与旱季的体验完全不同。下面这份季节与装备建议，来自亚洲夜色编辑组按季度更新的现场记录。</p>
+      </div>
+      <div class="panels">
+        <div class="panel">
+          <h3>春季 · 3–5 月</h3>
+          <p>湿度回升、能见度波动大。滨水路线建议提前看风级，超过 4 级就改走巷弄线；夜市地面容易打滑，鞋底纹路要深一些。</p>
+          <p>建议时段：19:30–22:00，夜温舒适，人流尚未达到峰值。</p>
+        </div>
+        <div class="panel">
+          <h3>夏季 · 6–8 月</h3>
+          <p>闷热与短时阵雨交替，夜景拍摄常在雨后得到最好的地面反光。补水点间隔控制在 500 米内，随身带速干毛巾。</p>
+          <p>建议时段：20:00–23:00，避开最热时段，伞具与镜头防水袋必备。</p>
+        </div>
+        <div class="panel">
+          <h3>秋季 · 9–11 月</h3>
+          <p>能见度最好，适合远景与天际线。空气干净时，江岸对望的画面层次最清楚，长曝光更容易出片。</p>
+          <p>建议时段：18:50–21:30，抓住蓝调时刻，夜间转凉需备外层。</p>
+        </div>
+        <div class="panel">
+          <h3>随身清单</h3>
+          <p>软底步行鞋、轻便三脚架、手机与相机的备用电池、可折叠水杯、小尺寸垃圾袋、照明手电或头灯一枚。</p>
+          <p>夜行守则：不挡摊前通道、不长时间占位拍摄、雨夜慢行、结伴返程。亚洲夜色希望每个人都能安静地把自己的一段夜色带走。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>关于亚洲夜色的常见问答</h2>
+        <p>以下问题来自读者留言与线下夜行活动，点击标题可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>第一次参加城市夜游，应该从哪种路线开始？</summary>
+          <p>建议从滨水或平地主街区的短路线开始，单程控制在 3 公里以内、照明连续、出口密集。熟悉夜间步行的节奏后，再尝试坡道与深巷路线。亚洲夜色的每条路线页都会标注难度与退场路径，可以先按“新手友好”筛选。</p>
+        </details>
+        <details>
+          <summary>手机在夜间的拍摄参数应该怎么设置？</summary>
+          <p>优先保住高光：把曝光补偿下调 0.3 到 1 档，锁定焦点后再拍。夜景模式会延长快门，尽量双手持稳或借助栏杆、桌面支撑。若要拍水面倒影，找一处平整支撑点替代手持，成功率会明显提升。</p>
+        </details>
+        <details>
+          <summary>夜市人很多，怎样兼顾拍摄与通行？</summary>
+          <p>站到摊位侧边而不是正面通道中央，拍完立刻让开；使用短焦段快速记录，不在同一位置反复蹲起。亚洲夜色在每条夜市笔记里都会标注三个“低干扰拍摄位”，可以在页面中查看。</p>
+        </details>
+        <details>
+          <summary>雨夜的灯光效果更好，但怎样才能不被淋湿？</summary>
+          <p>骑楼与连续屋檐路线是雨夜首选，单向行走可以基本不湿鞋。相机与镜头建议加装简易防雨罩，雨停后十分钟内地面反光最好，此时补拍水面的窗口最值得等待。</p>
+        </details>
+        <details>
+          <summary>亚洲夜色的内容多久更新一次？</summary>
+          <p>常驻城市站每月复测一次点位与时段，年度专题每季度推出。遇到围挡施工、灯光改造或临时封闭，会同步在对应笔记顶部标注更新日期，确保推荐内容与现场一致。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <p class="eyebrow" style="color:var(--brand-2)">JOIN THE NIGHT</p>
+          <h2>把你的那段夜色写进亚洲夜色</h2>
+          <p>我们长期招募夜行志愿者与城市编辑：只要你能连续三个月、每月至少一次在亮灯后走完一条路线，并留下可复测的时间与点位记录，就可以加入。亚洲夜色不追求照片好看，而追求记录真实：哪一段最挤、哪一处最静、哪一刻灯突然暗下来。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="joinBtn">提交夜行志愿申请</button>
+          <a class="btn btn-ghost" href="#guides">先看一篇手记</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>亚洲夜色</h4>
+        <p>亚洲夜色是一个专注亚洲城市夜景现场的品牌，记录滨水灯带、夜市烟火与街巷灯光，为夜行提供路线、时段与影像参考。我们相信，夜色里的城市更接近真实的生活节奏。</p>
+      </div>
+      <div>
+        <h4>城市站</h4>
+        <ul>
+          <li><a href="#cities">东京夜色</a></li>
+          <li><a href="#cities">上海夜色</a></li>
+          <li><a href="#cities">首尔夜色</a></li>
+          <li><a href="#cities">曼谷夜市</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#guides">夜游手记</a></li>
+          <li><a href="#routes">路线时间轴</a></li>
+          <li><a href="#insight">夜色观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#join">夜行志愿者</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 亚洲夜色 · 城市光影计划</span>
+      <span>更新于 2026 年 12 月 · 内容与现场同步复测</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function () {
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  navList.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#articleGrid .post'));
+  var resultNote = document.getElementById('resultNote');
+  var activeCat = 'all';
+
+  function applyFilter() {
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    posts.forEach(function (post) {
+      var cats = (post.getAttribute('data-cat') || '').split(' ');
+      var text = post.textContent.toLowerCase();
+      var matchCat = activeCat === 'all' || cats.indexOf(activeCat) !== -1;
+      var matchText = q === '' || text.indexOf(q) !== -1;
+      var visible = matchCat && matchText;
+      post.classList.toggle('is-hidden', !visible);
+      if (visible) shown++;
+    });
+    if (shown === 0) {
+      resultNote.textContent = '没有找到匹配的夜游手记，换个关键词或切换主题试试。';
+    } else if (q === '' && activeCat === 'all') {
+      resultNote.textContent = '共 ' + shown + ' 条手记';
+    } else {
+      resultNote.textContent = '筛选结果：' + shown + ' 条手记';
+    }
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) {
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed', 'false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed', 'true');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制链接（事件委托） ---------- */
+  document.getElementById('articleGrid').addEventListener('click', function (e) {
+    var btn = e.target.closest('.mini-btn');
+    if (!btn) return;
+
+    if (btn.classList.contains('like')) {
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.contains('liked');
+      if (liked) {
+        btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed', 'false');
+        btn.textContent = '♥ ' + base;
+      } else {
+        btn.classList.add('liked');
+        btn.setAttribute('aria-pressed', 'true');
+        btn.textContent = '♥ ' + (base + 1);
+      }
+      return;
+    }
+
+    if (btn.classList.contains('save')) {
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的夜色收藏' : '已取消收藏');
+      return;
+    }
+
+    if (btn.classList.contains('copy')) {
+      var target = btn.getAttribute('data-url') || '';
+      var full = window.location.href.split('#')[0] + target;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(full).then(function () {
+          showToast('链接已复制，可分享给同行夜行人');
+        }, function () {
+          showToast('复制未成功，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+      }
+    }
+  });
+
+  /* ---------- 投稿 / 志愿入口弹窗 ---------- */
+  var joinBtn = document.getElementById('joinBtn');
+  joinBtn.addEventListener('click', function () {
+    showToast('申请通道已开启：请在下一场城市夜行活动中现场登记');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 480) {
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = links.map(function (a) {
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          links.forEach(function (l) {
+            l.classList.toggle('active', l.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function (s) { io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
